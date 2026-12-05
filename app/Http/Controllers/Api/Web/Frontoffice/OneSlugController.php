@@ -1,5 +1,4 @@
 <?php
-
 namespace App\Http\Controllers\Api\Web\Frontoffice;
 
 use App\Http\Controllers\Api\BaseController;
