@@ -70,7 +70,7 @@ class PublicationSeeder extends Seeder
             return;
         }
 
-        $totalPages = 10;
+        $totalPages = (int) ($firstPage['total_pages'] ?? 1);
         $totalPosts = (int) ($firstPage['total_posts'] ?? count($firstPage['posts']));
         $posts = $firstPage['posts'];
 

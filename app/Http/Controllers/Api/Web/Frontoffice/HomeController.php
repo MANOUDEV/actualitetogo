@@ -45,7 +45,7 @@ class HomeController extends BaseController
             ->where('status', 'publish')
             ->where('publication_type_id', 1)
             ->whereHas('categories', function ($query) use ($categoryId) {
-                $query->where('categories.id', 12);
+                $query->where('categories.id', $categoryId);
             })
             ->with([
                 'author',
